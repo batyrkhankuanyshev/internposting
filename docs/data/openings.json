@@ -1,8 +1,8 @@
 {
  "meta": {
-  "linkedin_last_ok": "2026-12-27T22:17:33Z",
+  "linkedin_last_ok": "2026-12-28T06:38:13Z",
   "linkedin_period": "r604800",
-  "generated_at": "2026-12-27T22:17:33Z",
+  "generated_at": "2026-12-28T06:38:13Z",
   "first_run_at": "2026-11-11T06:57:35Z"
  },
  "sources": [
@@ -135,14 +135,6 @@
    "hk": 0
   },
   {
-   "company": "JPMorgan Chase",
-   "type": "oracle",
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "seen": 0,
-   "hk": 0
-  },
-  {
    "company": "Knight Frank",
    "type": "workday",
    "ok": false,
@@ -179,6 +171,14 @@
    "type": "workday",
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs",
+   "seen": 0,
+   "hk": 0
+  },
+  {
+   "company": "Moelis & Company",
+   "type": "workday",
+   "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs",
    "seen": 0,
    "hk": 0
   },
@@ -258,6 +258,14 @@
    "company": "Wellington Management",
    "type": "workday",
    "ok": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/Campus/jobs",
+   "seen": 0,
+   "hk": 0
+  },
+  {
+   "company": "Wellington Management",
+   "type": "workday",
+   "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs",
    "seen": 0,
    "hk": 0
@@ -266,7 +274,7 @@
    "company": "Airwallex",
    "type": "ashby",
    "ok": true,
-   "seen": 526,
+   "seen": 525,
    "hk": 0,
    "secs": 0.2
   },
@@ -284,23 +292,23 @@
    "ok": true,
    "seen": 100,
    "hk": 0,
-   "secs": 0.8
+   "secs": 1.0
   },
   {
    "company": "BNP Paribas",
    "type": "talnet",
    "ok": true,
-   "seen": 54,
+   "seen": 55,
    "hk": 0,
-   "secs": 1.0
+   "secs": 1.2
   },
   {
    "company": "BNY Mellon",
    "type": "oracle",
    "ok": true,
-   "seen": 113,
+   "seen": 112,
    "hk": 0,
-   "secs": 3.1
+   "secs": 2.7
   },
   {
    "company": "Bank of America",
@@ -308,7 +316,7 @@
    "ok": true,
    "seen": 5,
    "hk": 0,
-   "secs": 0.8
+   "secs": 1.1
   },
   {
    "company": "Bank of China (HK)",
@@ -316,7 +324,7 @@
    "ok": true,
    "seen": 282,
    "hk": 2,
-   "secs": 0.9
+   "secs": 1.1
   },
   {
    "company": "Boston Consulting Group (BCG)",
@@ -324,7 +332,7 @@
    "ok": true,
    "seen": 0,
    "hk": 0,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "company": "Bridgewater Associates",
@@ -340,7 +348,7 @@
    "ok": true,
    "seen": 124,
    "hk": 0,
-   "secs": 3.1
+   "secs": 3.4
   },
   {
    "company": "Citigroup",
@@ -348,7 +356,7 @@
    "ok": true,
    "seen": 5,
    "hk": 3,
-   "secs": 1.1
+   "secs": 0.6
   },
   {
    "company": "Dymon Asia",
@@ -356,7 +364,7 @@
    "ok": true,
    "seen": 20,
    "hk": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "company": "ESR Group",
@@ -364,7 +372,7 @@
    "ok": true,
    "seen": 29,
    "hk": 0,
-   "secs": 0.6
+   "secs": 0.1
   },
   {
    "company": "EY",
@@ -372,13 +380,13 @@
    "ok": true,
    "seen": 33,
    "hk": 0,
-   "secs": 3.5
+   "secs": 3.4
   },
   {
    "company": "Evercore",
    "type": "talnet",
    "ok": true,
-   "seen": 52,
+   "seen": 50,
    "hk": 0,
    "secs": 0.5
   },
@@ -388,7 +396,7 @@
    "ok": true,
    "seen": 10,
    "hk": 2,
-   "secs": 1.0
+   "secs": 0.5
   },
   {
    "company": "Flow Traders",
@@ -396,7 +404,7 @@
    "ok": true,
    "seen": 42,
    "hk": 2,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "company": "HKJC (Jockey Club)",
@@ -404,7 +412,7 @@
    "ok": true,
    "seen": 125,
    "hk": 1,
-   "secs": 3.4
+   "secs": 3.3
   },
   {
    "company": "IMC Trading",
@@ -415,12 +423,20 @@
    "secs": 0.1
   },
   {
+   "company": "JPMorgan Chase",
+   "type": "oracle",
+   "ok": true,
+   "seen": 213,
+   "hk": 1,
+   "secs": 4.4
+  },
+  {
    "company": "Jane Street",
    "type": "janestreet",
    "ok": true,
    "seen": 212,
    "hk": 17,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "company": "Jump Trading",
@@ -428,7 +444,7 @@
    "ok": true,
    "seen": 57,
    "hk": 2,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "company": "Lazard",
@@ -436,7 +452,7 @@
    "ok": true,
    "seen": 50,
    "hk": 0,
-   "secs": 2.1
+   "secs": 2.7
   },
   {
    "company": "Lazard",
@@ -444,7 +460,7 @@
    "ok": true,
    "seen": 50,
    "hk": 0,
-   "secs": 2.0
+   "secs": 2.4
   },
   {
    "company": "Man Group",
@@ -452,15 +468,7 @@
    "ok": true,
    "seen": 55,
    "hk": 0,
-   "secs": 0.2
-  },
-  {
-   "company": "Moelis & Company",
-   "type": "workday",
-   "ok": true,
-   "seen": 10,
-   "hk": 0,
-   "secs": 1.9
+   "secs": 0.1
   },
   {
    "company": "Morgan Stanley",
@@ -476,7 +484,7 @@
    "ok": true,
    "seen": 9,
    "hk": 0,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "company": "Nvidia",
@@ -484,15 +492,15 @@
    "ok": true,
    "seen": 5,
    "hk": 0,
-   "secs": 1.1
+   "secs": 0.6
   },
   {
    "company": "OCBC Wing Hang",
    "type": "workday",
    "ok": true,
-   "seen": 372,
+   "seen": 373,
    "hk": 1,
-   "secs": 14.6
+   "secs": 13.3
   },
   {
    "company": "Optiver",
@@ -508,7 +516,7 @@
    "ok": true,
    "seen": 0,
    "hk": 0,
-   "secs": 1.4
+   "secs": 1.6
   },
   {
    "company": "Point72",
@@ -532,15 +540,15 @@
    "ok": true,
    "seen": 60,
    "hk": 4,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "company": "Schroders",
    "type": "oracle",
    "ok": true,
-   "seen": 27,
+   "seen": 28,
    "hk": 0,
-   "secs": 1.9
+   "secs": 2.3
   },
   {
    "company": "Squarepoint Capital",
@@ -554,9 +562,9 @@
    "company": "Swire",
    "type": "rmk",
    "ok": true,
-   "seen": 2,
-   "hk": 0,
-   "secs": 1.5
+   "seen": 3,
+   "hk": 1,
+   "secs": 1.4
   },
   {
    "company": "WeLab",
@@ -565,14 +573,6 @@
    "seen": 37,
    "hk": 4,
    "secs": 0.5
-  },
-  {
-   "company": "Wellington Management",
-   "type": "workday",
-   "ok": true,
-   "seen": 1,
-   "hk": 0,
-   "secs": 1.1
   }
  ],
  "companies": [
@@ -2294,19 +2294,178 @@
    "updated": "2026-12-08",
    "job_list_url": "https://www.cityu.edu.hk/cc/portal/studentlan/2026.12.08%20Job%20List.xlsx",
    "intake": "Semester A & Winter Break 2026/27 Intake",
-   "confirmed_at": "2026-12-27T22:17:33Z",
+   "confirmed_at": "2026-12-28T06:38:13Z",
    "id": "cityu-itc-stem-internship-scheme",
    "name": "CityU ITC STEM Internship Scheme",
    "org": "City University of Hong Kong · College of Computing",
    "url": "https://www.cityu.edu.hk/cc/student-life-and-learning/internship-schemes/itc-stem-internship-scheme",
    "note": "Log in with your CityU EID to see the list of available internships.",
-   "checked_at": "2026-12-27T22:17:33Z",
+   "checked_at": "2026-12-28T06:38:13Z",
    "ok": true,
    "error": "",
    "changed_at": "2026-12-10T03:04:17Z"
   }
  ],
  "jobs": [
+  {
+   "title": "Summer Internship Programme 2027",
+   "location": "HKSAR, HK",
+   "url": "https://mycareers.swire.com/job/HKSAR-Summer-Internship-Programme-2027/1372107166/",
+   "posted": "28 Dec 2026",
+   "ext_id": "https://mycareers.swire.com/job/HKSAR-Summer-Internship-Programme-2027/1372107166/",
+   "kind": "internship",
+   "company_id": "swire",
+   "company": "Swire",
+   "source": "rmk",
+   "key": "swire:https://mycareers.swire.com/job/HKSAR-Summer-Internship-Programme-2027/1372107166/",
+   "src_key": "swire#0",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z",
+   "linkedin_url": "https://www.linkedin.com/jobs/view/4506685033/"
+  },
+  {
+   "title": "SCMP Summer Internship Programme 2027",
+   "company": "South China Morning Post SCMP",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4505535514/",
+   "posted": "2026-12-28",
+   "ext_id": "4505535514",
+   "kind": "internship",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4505535514",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Wealth Management-Project Intern- Digital Finance Centre",
+   "company": "CICC",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4505551149/",
+   "posted": "2026-12-28",
+   "ext_id": "4505551149",
+   "kind": "internship",
+   "company_id": "cicc",
+   "source": "linkedin",
+   "key": "li:4505551149",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z",
+   "checked": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "User Operations Intern",
+   "company": "BIT Official",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4505543301/",
+   "posted": "2026-12-28",
+   "ext_id": "4505543301",
+   "kind": "internship",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4505543301",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Marketing Intern",
+   "company": "OfferToday",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4505537524/",
+   "posted": "2026-12-28",
+   "ext_id": "4505537524",
+   "kind": "internship",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4505537524",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Product Intern",
+   "company": "Bitget",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4506679043/",
+   "posted": "2026-12-28",
+   "ext_id": "4506679043",
+   "kind": "internship",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4506679043",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "B2B Business Development Intern",
+   "company": "Linkedin Leadership System",
+   "location": "Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4505541543/",
+   "posted": "2026-12-28",
+   "ext_id": "4505541543",
+   "kind": "internship",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4505541543",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Wealth Management Trainee（ 2025-2027 graduates are welcome）",
+   "company": "AIA",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4505555537/",
+   "posted": "2026-12-28",
+   "ext_id": "4505555537",
+   "kind": "graduate",
+   "company_id": "aia-group",
+   "source": "linkedin",
+   "key": "li:4505555537",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z",
+   "checked": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "2027 Fresh Grad Hire - Intelligent R&D and Operations Platform Engineer",
+   "company": "Futu Holdings Limited",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4503559494/",
+   "posted": "2026-12-23",
+   "ext_id": "4503559494",
+   "kind": "graduate",
+   "company_id": "futu-moomoo",
+   "source": "linkedin",
+   "key": "li:4503559494",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z",
+   "checked": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Graduate Trainee",
+   "company": "Schneider Electric",
+   "location": "Eastern District, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4504779387/",
+   "posted": "2026-12-28",
+   "ext_id": "4504779387",
+   "kind": "graduate",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4504779387",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Engineering Trainee",
+   "company": "Schneider Electric",
+   "location": "Eastern District, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4504774487/",
+   "posted": "2026-12-28",
+   "ext_id": "4504774487",
+   "kind": "graduate",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4504774487",
+   "first_seen": "2026-12-28T06:38:13Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
   {
    "title": "Business Process Analyst, Intern",
    "company": "AIA Hong Kong",
@@ -2319,7 +2478,7 @@
    "source": "linkedin",
    "key": "li:4504723875",
    "first_seen": "2026-12-27T13:20:17Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T22:17:33Z"
   },
   {
@@ -2349,7 +2508,7 @@
    "source": "linkedin",
    "key": "li:4505288797",
    "first_seen": "2026-12-26T21:51:13Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-26T21:51:13Z"
   },
   {
@@ -2378,7 +2537,7 @@
    "source": "linkedin",
    "key": "li:4494977646",
    "first_seen": "2026-12-25T13:49:48Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Trainee",
@@ -2392,7 +2551,7 @@
    "source": "linkedin",
    "key": "li:4506305053",
    "first_seen": "2026-12-24T22:56:53Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-24T22:56:53Z"
   },
   {
@@ -2407,7 +2566,7 @@
    "source": "linkedin",
    "key": "li:4504999711",
    "first_seen": "2026-12-24T22:56:53Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Wealth Management (Risk&Control)(A205988)",
@@ -2421,7 +2580,7 @@
    "source": "linkedin",
    "key": "li:4504983710",
    "first_seen": "2026-12-24T13:54:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Continuous Improvement",
@@ -2435,7 +2594,7 @@
    "source": "linkedin",
    "key": "li:4504991237",
    "first_seen": "2026-12-24T13:54:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Graphic Design Intern (平面设计实习生)",
@@ -2449,7 +2608,7 @@
    "source": "linkedin",
    "key": "li:4506143752",
    "first_seen": "2026-12-24T13:54:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Administrator, Insurance Non-sales [Fresh grad welcomed]",
@@ -2463,7 +2622,7 @@
    "source": "linkedin",
    "key": "li:4504985207",
    "first_seen": "2026-12-24T13:54:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Commercial Graduate Trainee 2027",
@@ -2477,7 +2636,7 @@
    "source": "linkedin",
    "key": "li:4504952781",
    "first_seen": "2026-12-24T06:07:14Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Internship, Wealth Management",
@@ -2520,7 +2679,7 @@
    "key": "welab:955",
    "src_key": "welab#0",
    "first_seen": "2026-12-23T13:50:59Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "linkedin_url": "https://www.linkedin.com/jobs/view/4504674698/"
   },
   {
@@ -2535,7 +2694,7 @@
    "source": "linkedin",
    "key": "li:4495180484",
    "first_seen": "2026-12-23T13:50:59Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Cybersecurity Specialist (CTI), Open to Fresh Graduates",
@@ -2549,7 +2708,7 @@
    "source": "linkedin",
    "key": "li:4505917220",
    "first_seen": "2026-12-23T13:50:59Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Graduate Project Manager - Graduate Development Program 2027",
@@ -2563,7 +2722,7 @@
    "source": "linkedin",
    "key": "li:4504665436",
    "first_seen": "2026-12-23T13:50:59Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Business Development and Marketing Intern",
@@ -2605,7 +2764,7 @@
    "source": "linkedin",
    "key": "li:4504648155",
    "first_seen": "2026-12-23T06:01:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Process Optimization Intern - base Hong Kong",
@@ -2619,7 +2778,7 @@
    "source": "linkedin",
    "key": "li:4504652318",
    "first_seen": "2026-12-23T06:01:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Internal Audit Data Analytics, Intern",
@@ -2633,8 +2792,8 @@
    "source": "linkedin",
    "key": "li:4503566603",
    "first_seen": "2026-12-23T06:01:56Z",
-   "last_seen": "2026-12-27T22:17:33Z",
-   "checked": "2026-12-23T13:50:59Z"
+   "last_seen": "2026-12-28T06:38:13Z",
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "HR Intern- HR Operations & Payroll",
@@ -2648,7 +2807,7 @@
    "source": "linkedin",
    "key": "li:4504641210",
    "first_seen": "2026-12-23T06:01:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Actuarial Internship Program 1H 2027– Asia Risk Management",
@@ -2663,7 +2822,7 @@
    "key": "li:4504639770",
    "first_seen": "2026-12-23T06:01:56Z",
    "last_seen": "2026-12-23T06:01:56Z",
-   "checked": "2026-12-23T13:50:59Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Internship – Strategic Communication",
@@ -2677,7 +2836,7 @@
    "source": "linkedin",
    "key": "li:4504851206",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Public Relations Communications Intern (Corporate)",
@@ -2691,7 +2850,7 @@
    "source": "linkedin",
    "key": "li:4505141191",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "香港业务实习生",
@@ -2705,7 +2864,7 @@
    "source": "linkedin",
    "key": "li:4505153737",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Infrastructure Operations Intern",
@@ -2719,7 +2878,7 @@
    "source": "linkedin",
    "key": "li:4504438189",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Relationship Management - Commercial Banking - Internship",
@@ -2733,7 +2892,7 @@
    "source": "linkedin",
    "key": "li:4504409609",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T22:17:33Z"
   },
   {
@@ -2748,7 +2907,7 @@
    "source": "linkedin",
    "key": "li:4504421199",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T22:17:33Z"
   },
   {
@@ -2763,7 +2922,7 @@
    "source": "linkedin",
    "key": "li:4503188488",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Group Secretariat & Intellectual Property",
@@ -2777,7 +2936,7 @@
    "source": "linkedin",
    "key": "li:4503164199",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Jacobs Internship Program 2027",
@@ -2791,7 +2950,7 @@
    "source": "linkedin",
    "key": "li:4505146890",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Social Media & Creative Intern",
@@ -2805,7 +2964,7 @@
    "source": "linkedin",
    "key": "li:4504420688",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Graduate Trainee Programme",
@@ -2819,7 +2978,7 @@
    "source": "linkedin",
    "key": "li:4504430400",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Jacobs Graduate Program 2027",
@@ -2833,7 +2992,7 @@
    "source": "linkedin",
    "key": "li:4505147805",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Group Internal Audit Team",
@@ -2847,7 +3006,7 @@
    "source": "linkedin",
    "key": "li:4503198135",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Group Brand & Comms",
@@ -2861,7 +3020,7 @@
    "source": "linkedin",
    "key": "li:4503192350",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Product & Underwriting",
@@ -2875,7 +3034,7 @@
    "source": "linkedin",
    "key": "li:4503191447",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Retail Management Trainee Program 2027",
@@ -2889,7 +3048,7 @@
    "source": "linkedin",
    "key": "li:4503194396",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Graduate Building Surveyor - Graduate Development Program 2027",
@@ -2903,7 +3062,7 @@
    "source": "linkedin",
    "key": "li:4504407858",
    "first_seen": "2026-12-22T14:03:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Building or Civil Engineering Graduate",
@@ -3018,7 +3177,7 @@
    "source": "linkedin",
    "key": "li:4503673513",
    "first_seen": "2026-12-21T15:26:07Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Brand Marketing Intern (品牌实习生)",
@@ -3032,7 +3191,7 @@
    "source": "linkedin",
    "key": "li:4504573562",
    "first_seen": "2026-12-21T15:26:07Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Trainee, Client Office",
@@ -3046,22 +3205,8 @@
    "source": "linkedin",
    "key": "li:4503671423",
    "first_seen": "2026-12-21T15:26:07Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T05:47:07Z"
-  },
-  {
-   "title": "Executive Trainee Programme 2027",
-   "company": "ACCA Careers",
-   "location": "Hong Kong, Hong Kong SAR",
-   "url": "https://www.linkedin.com/jobs/view/4504591464/",
-   "posted": "2026-12-21",
-   "ext_id": "4504591464",
-   "kind": "graduate",
-   "company_id": null,
-   "source": "linkedin",
-   "key": "li:4504591464",
-   "first_seen": "2026-12-21T15:26:07Z",
-   "last_seen": "2026-12-27T22:17:33Z"
   },
   {
    "title": "Graduate Engineer - MEP",
@@ -3075,7 +3220,7 @@
    "source": "linkedin",
    "key": "li:4504589466",
    "first_seen": "2026-12-21T15:26:07Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "AI & Algorithms Engineer, Early Career Talent Programme",
@@ -3088,6 +3233,20 @@
    "company_id": null,
    "source": "linkedin",
    "key": "li:4504587063",
+   "first_seen": "2026-12-21T15:26:07Z",
+   "last_seen": "2026-12-28T06:38:13Z"
+  },
+  {
+   "title": "Executive Trainee Programme 2027",
+   "company": "ACCA Careers",
+   "location": "Hong Kong, Hong Kong SAR",
+   "url": "https://www.linkedin.com/jobs/view/4504591464/",
+   "posted": "2026-12-21",
+   "ext_id": "4504591464",
+   "kind": "graduate",
+   "company_id": null,
+   "source": "linkedin",
+   "key": "li:4504591464",
    "first_seen": "2026-12-21T15:26:07Z",
    "last_seen": "2026-12-27T22:17:33Z"
   },
@@ -3232,7 +3391,7 @@
    "key": "jpmorgan-chase:210817766",
    "src_key": "jpmorgan-chase#0",
    "first_seen": "2026-12-19T12:10:56Z",
-   "last_seen": "2026-12-27T13:20:17Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "AI Engineer - Internship (F/M)",
@@ -4828,7 +4987,7 @@
    "key": "welab:949",
    "src_key": "welab#0",
    "first_seen": "2026-12-09T11:25:36Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Wealth Management - Project Intern (Client Onboarding)",
@@ -5003,7 +5162,7 @@
    "source": "linkedin",
    "key": "li:4498679321",
    "first_seen": "2026-12-08T18:29:53Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern, Anti-Financial Crime Compliance AP - Limited to 8 months",
@@ -5331,7 +5490,7 @@
    "source": "linkedin",
    "key": "li:4488684771",
    "first_seen": "2026-12-07T08:15:55Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-24T06:07:14Z"
   },
   {
@@ -5346,7 +5505,7 @@
    "source": "linkedin",
    "key": "li:4498529726",
    "first_seen": "2026-12-07T08:15:55Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-24T22:56:53Z"
   },
   {
@@ -5575,7 +5734,7 @@
    "source": "linkedin",
    "key": "li:4438080262",
    "first_seen": "2026-12-05T20:30:56Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Hong Kong TEFL Internship",
@@ -5673,7 +5832,7 @@
    "source": "linkedin",
    "key": "li:4495774545",
    "first_seen": "2026-12-04T07:56:45Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Actuarial Intern (Jul - Dec 2027)",
@@ -5687,7 +5846,7 @@
    "source": "linkedin",
    "key": "li:4498287560",
    "first_seen": "2026-12-04T07:56:45Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Summer Intern - Architecture",
@@ -5701,7 +5860,7 @@
    "source": "linkedin",
    "key": "li:4495771716",
    "first_seen": "2026-12-04T07:56:45Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Actuarial Internship Program 1H2027 (6.5 months) - Hong Kong Retirement Finance",
@@ -5744,7 +5903,7 @@
    "source": "linkedin",
    "key": "li:4497615291",
    "first_seen": "2026-12-03T07:24:51Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Fresh Grad Hire - Security Compliance Engineer",
@@ -5758,8 +5917,8 @@
    "source": "linkedin",
    "key": "li:4495130191",
    "first_seen": "2026-12-03T07:24:51Z",
-   "last_seen": "2026-12-27T22:17:33Z",
-   "checked": "2026-12-23T13:50:59Z"
+   "last_seen": "2026-12-28T06:38:13Z",
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Associate Solutions Architect Intern, Hong Kong",
@@ -5774,7 +5933,7 @@
    "key": "li:4473230870",
    "first_seen": "2026-12-03T07:24:51Z",
    "last_seen": "2026-12-15T13:57:41Z",
-   "checked": "2026-12-23T13:50:59Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Research Intern on 3D/Video Foundation Models",
@@ -5845,7 +6004,7 @@
    "key": "li:4497699153",
    "first_seen": "2026-12-03T07:24:51Z",
    "last_seen": "2026-12-09T11:25:36Z",
-   "checked": "2026-12-23T13:50:59Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Risk and Compliance Intern",
@@ -5916,7 +6075,7 @@
    "key": "li:4495169063",
    "first_seen": "2026-12-03T07:24:51Z",
    "last_seen": "2026-12-08T18:29:53Z",
-   "checked": "2026-12-23T13:50:59Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Data Scientist - Internship/Co-op (Winter)",
@@ -6001,7 +6160,7 @@
    "key": "hkjc-jockey-club:https://careers.hkjc.com/job/Tracks-Trainee-%28Turf%29/1371136266/",
    "src_key": "hkjc-jockey-club#0",
    "first_seen": "2026-12-02T02:34:17Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "linkedin_url": "https://www.linkedin.com/jobs/view/4496757075/"
   },
   {
@@ -6016,7 +6175,7 @@
    "source": "linkedin",
    "key": "li:4494820088",
    "first_seen": "2026-12-02T02:34:17Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T22:17:33Z"
   },
   {
@@ -6031,7 +6190,7 @@
    "source": "linkedin",
    "key": "li:4497019116",
    "first_seen": "2026-12-02T02:34:17Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T22:17:33Z"
   },
   {
@@ -6046,7 +6205,7 @@
    "source": "linkedin",
    "key": "li:4497037343",
    "first_seen": "2026-12-02T02:34:17Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "(Assistant) Credit Control Officer (Fresh Grad Welcome)",
@@ -6259,7 +6418,7 @@
    "source": "linkedin",
    "key": "li:4496346283",
    "first_seen": "2026-12-01T02:06:26Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T22:17:33Z"
   },
   {
@@ -6333,7 +6492,7 @@
    "key": "li:4496307901",
    "first_seen": "2026-11-30T08:25:41Z",
    "last_seen": "2026-12-06T07:36:41Z",
-   "checked": "2026-12-22T23:08:48Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Marketing & Design Intern",
@@ -6376,7 +6535,7 @@
    "key": "li:4484667414",
    "first_seen": "2026-11-30T08:25:41Z",
    "last_seen": "2026-12-06T07:36:41Z",
-   "checked": "2026-12-22T23:08:48Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern",
@@ -6547,7 +6706,7 @@
    "key": "li:4495316348",
    "first_seen": "2026-11-27T21:19:02Z",
    "last_seen": "2026-12-04T07:56:45Z",
-   "checked": "2026-12-22T23:08:48Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Sourcing Analyst (Fresh Graduate)",
@@ -6578,21 +6737,6 @@
    "last_seen": "2026-11-30T08:25:41Z"
   },
   {
-   "title": "2027 Fresh Grad Hire - Intelligent R&D and Operations Platform Engineer",
-   "company": "Futu Holdings Limited",
-   "location": "Hong Kong, Hong Kong SAR",
-   "url": "https://www.linkedin.com/jobs/view/4492367565/",
-   "posted": "2026-11-23",
-   "ext_id": "4492367565",
-   "kind": "graduate",
-   "company_id": "futu-moomoo",
-   "source": "linkedin",
-   "key": "li:4492367565",
-   "first_seen": "2026-11-27T21:19:02Z",
-   "last_seen": "2026-11-29T20:32:25Z",
-   "checked": "2026-12-22T23:08:48Z"
-  },
-  {
    "title": "2027 Fresh Grad Hire - AI Algorithm Engineer",
    "company": "Futu Holdings Limited",
    "location": "Hong Kong, Hong Kong SAR",
@@ -6620,7 +6764,7 @@
    "key": "li:4493871539",
    "first_seen": "2026-11-27T08:36:13Z",
    "last_seen": "2026-12-25T13:49:48Z",
-   "checked": "2026-12-22T23:08:48Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Graduate Engineer (Transportation Civil Infrastructure)",
@@ -7242,7 +7386,7 @@
    "source": "linkedin",
    "key": "li:4492395423",
    "first_seen": "2026-11-23T23:55:18Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Actuarial Internship (July - December 2027)",
@@ -7581,7 +7725,7 @@
    "key": "welab:943",
    "src_key": "welab#0",
    "first_seen": "2026-11-20T20:23:32Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Graduate Programme - Asia",
@@ -7652,7 +7796,7 @@
    "key": "schonfeld-strategic-advisors:8346895",
    "src_key": "schonfeld-strategic-advisors#0",
    "first_seen": "2026-11-19T20:38:50Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Actuarial Internship - General Insurance & Health",
@@ -7795,7 +7939,7 @@
    "key": "point72:8931689002",
    "src_key": "point72#0",
    "first_seen": "2026-11-17T20:56:52Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Arcadis 2027 Graduate Quantity Surveyor (Hong Kong & Macau)",
@@ -7879,7 +8023,7 @@
    "source": "linkedin",
    "key": "li:4474342331",
    "first_seen": "2026-11-13T19:43:30Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T05:47:07Z"
   },
   {
@@ -7894,7 +8038,7 @@
    "source": "linkedin",
    "key": "li:4490701655",
    "first_seen": "2026-11-13T19:43:30Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T05:47:07Z"
   },
   {
@@ -7923,7 +8067,7 @@
    "source": "linkedin",
    "key": "li:4480019270",
    "first_seen": "2026-11-12T19:55:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-26T21:51:13Z"
   },
   {
@@ -7938,7 +8082,7 @@
    "source": "linkedin",
    "key": "li:4490374620",
    "first_seen": "2026-11-12T19:55:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-26T21:51:13Z"
   },
   {
@@ -7954,7 +8098,7 @@
    "key": "schonfeld-strategic-advisors:8346891",
    "src_key": "schonfeld-strategic-advisors#0",
    "first_seen": "2026-11-11T19:37:07Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Systematic COO Intern",
@@ -7969,7 +8113,7 @@
    "key": "schonfeld-strategic-advisors:8244307",
    "src_key": "schonfeld-strategic-advisors#0",
    "first_seen": "2026-11-11T19:37:07Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Finance Intern (Distribution Compensation Team)",
@@ -7999,7 +8143,7 @@
    "source": "linkedin",
    "key": "li:4487675867",
    "first_seen": "2026-11-11T07:57:43Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Analog Design Engineer (Power Management) (New Grad)",
@@ -8013,7 +8157,7 @@
    "source": "linkedin",
    "key": "li:4454374219",
    "first_seen": "2026-11-11T07:57:43Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Analog Design Engineer(Precision Analog)(New Grad)",
@@ -8027,7 +8171,7 @@
    "source": "linkedin",
    "key": "li:4454359889",
    "first_seen": "2026-11-11T07:57:43Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Graduate Trainee - Front Office / Guest Experience",
@@ -8141,7 +8285,7 @@
    "key": "citigroup:859037181484",
    "src_key": "citigroup#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027",
@@ -8156,7 +8300,7 @@
    "key": "citigroup:859037415015",
    "src_key": "citigroup#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Wealth - Citigold, Summer Analyst, Hong Kong, 2027",
@@ -8171,7 +8315,7 @@
    "key": "citigroup:859037415503",
    "src_key": "citigroup#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Electronic Trading Associate Summer Internship Programme 2027 Hong Kong",
@@ -8278,7 +8422,7 @@
    "key": "bank-of-china-hk:https://careers.pageuppeople.com/798/cw/en/job/500074",
    "src_key": "bank-of-china-hk#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Retail Network Trainee",
@@ -8293,7 +8437,7 @@
    "key": "bank-of-china-hk:https://careers.pageuppeople.com/798/cw/en/job/498968",
    "src_key": "bank-of-china-hk#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Business Compliance - Assistant Manager / Manager (Fresh Graduates are Welcome)",
@@ -8308,7 +8452,7 @@
    "key": "ocbc-wing-hang:/job/OCBC-Hong-Kong/Business-Compliance---Assistant-Manager---Manager--Fresh-Graduates-are-Welcome-_JR00009937-1",
    "src_key": "ocbc-wing-hang#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Business Off-Cycle Internship Programme 2027 - Hong Kong",
@@ -8323,7 +8467,7 @@
    "key": "fidelity-international:1418",
    "src_key": "fidelity-international#1",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Fixed Income Off-Cycle Internship Programme 2027 - Hong Kong",
@@ -8338,7 +8482,7 @@
    "key": "fidelity-international:1396",
    "src_key": "fidelity-international#1",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Summer Internship – Account Analyst, APAC",
@@ -8383,7 +8527,7 @@
    "key": "point72:8899753002",
    "src_key": "point72#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Trader Intern (12-week program)",
@@ -8398,7 +8542,7 @@
    "key": "point72:8932943002",
    "src_key": "point72#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Corporate Access Intern",
@@ -8413,7 +8557,7 @@
    "key": "point72:8878966002",
    "src_key": "point72#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Long/Short Equity Support Research Intern, Hong Kong",
@@ -8428,7 +8572,7 @@
    "key": "point72:8899750002",
    "src_key": "point72#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Point72 Academy Investment Analyst Program for Experienced Professionals — Greater China",
@@ -8443,7 +8587,7 @@
    "key": "point72:8875470002",
    "src_key": "point72#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Quantitative Researcher - Intern",
@@ -8458,7 +8602,7 @@
    "key": "point72:7297657002",
    "src_key": "point72#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "linkedin_url": "https://www.linkedin.com/jobs/view/4506324273/"
   },
   {
@@ -8474,7 +8618,7 @@
    "key": "schonfeld-strategic-advisors:8238451",
    "src_key": "schonfeld-strategic-advisors#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Graduate Trading Applications Specialist",
@@ -8489,7 +8633,7 @@
    "key": "squarepoint-capital:6100081",
    "src_key": "squarepoint-capital#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Trading Infrastructure Specialist – Graduate Program",
@@ -8504,7 +8648,7 @@
    "key": "squarepoint-capital:7757021",
    "src_key": "squarepoint-capital#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Cybersecurity Engineer (Full-Time: New Grad)",
@@ -8519,7 +8663,7 @@
    "key": "jane-street:8842129002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Cybersecurity Engineer (Summer Internship)",
@@ -8534,7 +8678,7 @@
    "key": "jane-street:8810604002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "IT Operations Engineer (Summer Internship)",
@@ -8549,7 +8693,7 @@
    "key": "jane-street:8641377002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Linux Engineer (Full-Time: New Grad)",
@@ -8564,7 +8708,7 @@
    "key": "jane-street:8643171002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Linux Engineer (Summer Internship)",
@@ -8579,7 +8723,7 @@
    "key": "jane-street:8625946002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Machine Learning Researcher (Full-Time: New Grad)",
@@ -8594,7 +8738,7 @@
    "key": "jane-street:8576934002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Machine Learning Researcher (Summer Internship)",
@@ -8609,7 +8753,7 @@
    "key": "jane-street:8596771002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Quantitative Researcher (Summer Internship)",
@@ -8624,7 +8768,7 @@
    "key": "jane-street:8623868002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Quantitative Researcher (Full-Time: New Grad)",
@@ -8639,7 +8783,7 @@
    "key": "jane-street:8754684002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Quantitative Trader (Full-Time: New Grad)",
@@ -8654,7 +8798,7 @@
    "key": "jane-street:8415898002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Quantitative Trader (Summer Internship)",
@@ -8669,7 +8813,7 @@
    "key": "jane-street:8623733002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Sales and Trading (Summer Internship)",
@@ -8684,7 +8828,7 @@
    "key": "jane-street:8630687002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Software Engineer (Summer Internship)",
@@ -8699,7 +8843,7 @@
    "key": "jane-street:8617298002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Software Engineer (Full-Time: New Grad)",
@@ -8714,7 +8858,7 @@
    "key": "jane-street:8637960002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Strategy and Product (Summer Internship)",
@@ -8729,7 +8873,7 @@
    "key": "jane-street:8630713002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Trading Desk Operations Engineer (Full-Time: New Grad)",
@@ -8744,7 +8888,7 @@
    "key": "jane-street:8759009002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Trading Desk Operations Engineer (Summer Internship)",
@@ -8759,7 +8903,7 @@
    "key": "jane-street:8620505002",
    "src_key": "jane-street#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Campus AI/ML Researcher (Intern)",
@@ -8774,7 +8918,7 @@
    "key": "jump-trading:8027938",
    "src_key": "jump-trading#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Campus C++ Software Engineer (Intern)",
@@ -8789,7 +8933,7 @@
    "key": "jump-trading:8027860",
    "src_key": "jump-trading#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "PhD Graduate Quantitative Researcher",
@@ -8804,7 +8948,7 @@
    "key": "flow-traders:8213037",
    "src_key": "flow-traders#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Trading Intern",
@@ -8819,7 +8963,7 @@
    "key": "flow-traders:8102618",
    "src_key": "flow-traders#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "linkedin_url": "https://www.linkedin.com/jobs/view/4446611326/"
   },
   {
@@ -9132,7 +9276,7 @@
    "key": "welab:818",
    "src_key": "welab#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Insight Day",
@@ -9147,7 +9291,7 @@
    "key": "alphasights:8161035",
    "src_key": "alphasights#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Summer Internship Program, Client Service (2027 Start)",
@@ -9162,7 +9306,7 @@
    "key": "alphasights:8152244",
    "src_key": "alphasights#0",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "linkedin_url": "https://www.linkedin.com/jobs/view/4457100323/"
   },
   {
@@ -9177,7 +9321,7 @@
    "source": "linkedin",
    "key": "li:4464792981",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Arcadis 2027 Project Management Summer Intern (Hong Kong)",
@@ -9191,7 +9335,7 @@
    "source": "linkedin",
    "key": "li:4465541828",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Intern - Speculative",
@@ -9205,7 +9349,7 @@
    "source": "linkedin",
    "key": "li:4464891645",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Summer Internship Program - APAC",
@@ -9219,7 +9363,7 @@
    "source": "linkedin",
    "key": "li:4482447143",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-26T21:51:13Z"
   },
   {
@@ -9234,7 +9378,7 @@
    "source": "linkedin",
    "key": "li:4461857921",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Internship, Financial Services (Competitive Paid)",
@@ -9248,7 +9392,7 @@
    "source": "linkedin",
    "key": "li:4481190177",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Internship, Hong Kong",
@@ -9262,7 +9406,7 @@
    "source": "linkedin",
    "key": "li:4340399343",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Internship - AI Engineer",
@@ -9276,7 +9420,7 @@
    "source": "linkedin",
    "key": "li:4480996815",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "2027 Co-op Program",
@@ -9290,7 +9434,7 @@
    "source": "linkedin",
    "key": "li:4482063709",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Risk Advisory Intern",
@@ -9304,7 +9448,7 @@
    "source": "linkedin",
    "key": "li:4404673925",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "TRAINEE: COO Team Assistant - Risk Management",
@@ -9318,7 +9462,7 @@
    "source": "linkedin",
    "key": "li:4474348160",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-27T05:47:07Z"
   },
   {
@@ -9333,7 +9477,7 @@
    "source": "linkedin",
    "key": "li:4486535981",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-26T05:54:51Z"
   },
   {
@@ -9348,7 +9492,7 @@
    "source": "linkedin",
    "key": "li:4474337440",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z",
+   "last_seen": "2026-12-28T06:38:13Z",
    "checked": "2026-12-24T06:07:14Z"
   },
   {
@@ -9363,7 +9507,7 @@
    "source": "linkedin",
    "key": "li:4476265525",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Arcadis 2027 Graduate Consultant (Hong Kong)",
@@ -9377,7 +9521,7 @@
    "source": "linkedin",
    "key": "li:4465536762",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Arcadis 2027 Graduate Project Manager (Hong Kong)",
@@ -9391,7 +9535,7 @@
    "source": "linkedin",
    "key": "li:4465531858",
    "first_seen": "2026-11-11T06:57:35Z",
-   "last_seen": "2026-12-27T22:17:33Z"
+   "last_seen": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Quantitative Systematic Trading Internship - Master's: Summer 2027",
@@ -10111,7 +10255,7 @@
    "key": "li:4474727198",
    "first_seen": "2026-11-11T06:57:35Z",
    "last_seen": "2026-12-13T21:39:23Z",
-   "checked": "2026-12-22T23:08:48Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Leadership Trainee",
@@ -10155,7 +10299,7 @@
    "key": "li:4455715138",
    "first_seen": "2026-11-11T06:57:35Z",
    "last_seen": "2026-12-10T22:47:21Z",
-   "checked": "2026-12-22T23:08:48Z"
+   "checked": "2026-12-28T06:38:13Z"
   },
   {
    "title": "Research Intern (6 months or above)",
